@@ -1,0 +1,16 @@
+/* LoadingIndicator.module.css */
+.loadingContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px; /* Adjust as needed */
+}
+
+.dot {
+  width: 8px; /* Adjust size of dots */
+  height: 8px;
+  margin: 0 5px; /* Spacing between dots */
+  border-radius: 50%; /* Make dots circular */
+  background-color: var(--widget-primary-color); /* Color of the dots */
+  opacity: 0; /* Start with opacity 0 */
+}

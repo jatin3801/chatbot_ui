@@ -1,0 +1,36 @@
+.container {
+  position: fixed;
+  bottom: 80px;
+  right: 30px;
+  width: clamp(280px, 30vw, var(--widget-chat-max-width));
+  height: calc(100vh - 120px);
+  max-height: var(--widget-chat-max-height);
+  background-color: var(--widget-background);
+  border-radius: var(--widget-border-radius);
+  overflow: hidden;
+  transition: width 0.3s ease, height 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 888;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .container {
+    bottom: 80px;
+    right: 10px;
+    width: 90vw;
+    height: 70vh;
+    max-height: none;
+    border-radius: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    bottom: 80px;
+    right: 5px;
+    width: 95vw;
+    height: 65vh;
+  }
+}

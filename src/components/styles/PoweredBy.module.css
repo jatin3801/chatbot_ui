@@ -1,0 +1,25 @@
+.poweredByContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9f9f9; /* Light background */
+  border-top: 1px solid #ddd;
+  cursor: pointer;
+  padding: 2px;
+  transition: background-color 0.3s;
+}
+
+.poweredByContainer:hover {
+  background-color: #f1f1f1; /* Darker background on hover */
+}
+
+.logo {
+  width: 30px; /* Adjust the size of the logo */
+  height: 30px;
+  margin-right: 10px;
+}
+
+.text {
+  font-size: 0.9rem;
+  color: #333;
+}

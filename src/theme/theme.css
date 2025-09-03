@@ -1,0 +1,37 @@
+:root {
+  --widget-background: #ffffff;
+  --widget-border-color: #e0e0e0;
+  --widget-primary-color: #007bff;
+  --widget-secondary-color: #6c757d;
+  --widget-text-color: #333333;
+  --widget-input-background: #f8f9fa;
+  --widget-input-border-color: #ced4da;
+  --widget-font-family: "Arial", sans-serif;
+  --widget-font-size: 14px;
+  --widget-padding: 16px;
+  --widget-border-radius: 8px;
+  --bubble-background-color: #007bff;
+  --bubble-text-color: #ffffff;
+  --bubble-border-radius: 15px;
+  --input-field-background-color: #f1f3f5;
+  --input-field-border-radius: 20px;
+  --widget-chat-max-height: 600px;
+  --widget-chat-max-width: 375px;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  height: 4200px;
+}
+
+p{
+  margin: 0;
+}

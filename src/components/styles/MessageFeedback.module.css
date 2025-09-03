@@ -1,0 +1,42 @@
+.feedbackContainer {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px; /* Adds space between the AI message and feedback icons */
+}
+
+.feedbackIcon {
+  cursor: pointer;
+  transition: color 0.3s ease; /* Smooth color change on click */
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: transform 0.2s;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  transform: scale(1.2);
+}
+
+.thumbsUp {
+  color: #28a745; /* Green color for thumbs up */
+}
+
+.thumbsDown {
+  color: #dc3545; /* Red color for thumbs down */
+}
+
+.feedbackText {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #333;
+}

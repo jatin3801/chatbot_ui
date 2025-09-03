@@ -1,0 +1,30 @@
+.followUpContainer {
+  margin-top: 5px;
+  margin-left: 20px;
+  width: 80%;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5px;
+}
+
+.followUpButton {
+  color: #4b4b4b;
+  border: 1px solid #4b4b4b;
+  padding: 5px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  flex-shrink: 0;
+  display: flex;
+  width: fit-content;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.followUpButton:hover {
+  background-color: #fbfbfb; /* Darker blue on hover */
+}
+
+.followUpButton:active {
+  transform: scale(0.95); /* Scale down on active */
+}
